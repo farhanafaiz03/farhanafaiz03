@@ -2,8 +2,6 @@
 
 ### 🐙 Octo Stats
 
-> “Code is like humor. When you have to explain it, it’s bad.” — Cory House
-
 <div align="center">
 
   <!-- Top Languages -->
@@ -21,12 +19,6 @@
     width="100%"
   />
 
-  <p>
-    <a href="https://raw.githubusercontent.com/farhanafaiz03/farhanafaiz03/activity-assets/activity-30d.svg">30 days</a>
-    &nbsp;·&nbsp;
-    <a href="https://raw.githubusercontent.com/farhanafaiz03/farhanafaiz03/activity-assets/activity-90d.svg">90 days</a>
-    &nbsp;·&nbsp;
-    <a href="https://raw.githubusercontent.com/farhanafaiz03/farhanafaiz03/activity-assets/activity-365d.svg">365 days</a>
-  </p>
+  > “Code is like humor. When you have to explain it, it’s bad.” — Cory House
 
 </div>
