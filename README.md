@@ -6,15 +6,6 @@
 
 <div align="center">
 
-  <!-- GitHub Stats -->
-  <a href="https://github.com/farhanafaiz03">
-    <img
-      src="https://github-stats-extended.vercel.app/api?username=farhanafaiz03&show_icons=true&include_all_commits=true&number_format=short&custom_title=%40farhanafaiz03-GitHub-Stats&title_color=39d353&text_color=f0f6fc&icon_color=39d353&border_color=39d353&bg_color=0d1117&ring_color=39d353"
-      alt="GitHub statistics for farhanafaiz03"
-      height="190"
-    />
-  </a>
-
   <!-- Top Languages -->
   <img
     src="https://github-stats-extended.vercel.app/api/top-langs/?username=farhanafaiz03&layout=compact&langs_count=6&title_color=39d353&text_color=f0f6fc&border_color=39d353&bg_color=0d1117"
