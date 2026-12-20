@@ -1,24 +1,4 @@
 > **Turning data into discovery.**
 
-### 🐙 Octo Stats
 
-<div align="center">
-
-  <!-- Top Languages -->
-  <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=farhanafaiz03&layout=compact&langs_count=6&title_color=39d353&text_color=f0f6fc&border_color=39d353&bg_color=0d1117"
-    alt="Most represented programming languages in repositories"
-    height="190"
-  />
-
-
-  <!-- Contribution Activity -->
-  <img
-    src="https://raw.githubusercontent.com/farhanafaiz03/farhanafaiz03/activity-assets/activity-365d.svg"
-    alt="GitHub contribution activity over the last 365 days"
-    width="100%"
-  />
-
-  > “Code is like humor. When you have to explain it, it’s bad.” — Cory House
-
-</div>
+> **“Code is like humor. When you have to explain it, it’s bad.” — Cory House**
